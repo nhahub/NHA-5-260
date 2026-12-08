@@ -1,0 +1,8 @@
+﻿Insurance_ID,Insurance_Name,Insurance_Type,Coverage_Percent,Plan_Category,Active_Flag
+INS001,الصندوق الخيري للرعاية المجانية الكاملة,Charitable Fund,1,Full Charitable Coverage,Yes
+INS002,برنامج الدعم الخيري الجزئي ,Charitable Fund,0.85,Partial Charitable Coverage,Yes
+INS003,خطة تأمين نقابية تدريبية ,Professional Syndicate Scheme,0.8,Standard,Yes
+INS004,تأمين طبي خاص - الباقة الذهبية ,Private Health Insurance,0.9,Premium,Yes
+INS005,تأمين طبي خاص - الباقة الأساسية ,Private Health Insurance,0.7,Basic,Yes
+INS006,برنامج رعاية موظفي الشركات ,Corporate Scheme,0.85,Standard,No
+INS007,دفع ذاتي مدعوم,Subsidized Self-pay,0.5,Self-pay with Subsidy,Yes

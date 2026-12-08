@@ -1,0 +1,5 @@
+﻿Hospital_ID,Hospital_Name,Facility_Type,Location_ID,Ownership_Type,Bed_Capacity,Emergency_Available,Opening_Year
+HOS57357SIM,منشأة تدريبية لسياق مستشفى 57357,Specialized Pediatric Oncology Hospital,LOC000001,Non-profit Charitable,300,Yes,2007
+HOS000001,عيادة متابعة ورعاية نهارية تدريبية - الإسكندرية,Satellite Follow-up & Day Care Clinic,LOC000019,Non-profit Charitable,14,No,2016
+HOS000002,عيادة متابعة ورعاية نهارية تدريبية - طنطا,Satellite Follow-up & Day Care Clinic,LOC000038,Non-profit Charitable,14,No,2018
+HOS000003,عيادة متابعة ورعاية نهارية تدريبية - أسيوط,Satellite Follow-up & Day Care Clinic,LOC000075,Non-profit Charitable,14,No,2019
