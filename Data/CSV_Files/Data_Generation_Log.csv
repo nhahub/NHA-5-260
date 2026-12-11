@@ -1,0 +1,38 @@
+﻿Item,Value
+Source workbook,Egypt_Healthcare_Synthetic_Database_9000_Patients2 - Copy.xlsx
+Original worksheet count,33
+Original patient count,9000
+Original demographic profile count,489
+Final demographic profile count,9000
+Reconstruction seed,20261128
+Reconstruction date,2026-11-28
+Source Female count,3960
+Source Male count,5040
+Female target rows,4000
+Female target source mix,3960 prior Female; 40 prior Male
+Female target IDs,Existing Patient_ID values preserved; no new patients created
+Patient_Name field,Added as documented schema extension because source Patients had no full name field
+Email policy,Fictional name-derived addresses end with gmail.com or yahoo.com
+Patient profile method,"Independent demographics with controlled age, location, education, employment, smoking and blood-group variation"
+Age reference date,2025-12-31
+Age scope,Ages 1-22; young adults aged 19-22 included
+Visit reassignment,"Existing Visit_ID rows distributed across all existing patients; source Visit_Status preserved: Completed 29,790; Left Without Being Seen 54"
+Encounter date range,2022-01-01 through 2025-11-15
+Appointments status distribution,"{""Completed"": 25812, ""No-Show"": 3819, ""Scheduled"": 2160, ""Cancelled"": 4749}"
+Follow-up distribution,"{""No"": 11381, ""Yes"": 18463}"
+Lab order method,Existing Lab_Order_ID values retained; completion status varied
+Lab result method,One-to-many component rows retained only for completed orders
+Lab result row count,571672
+Lab turnaround grain,First valid result timestamp once per Lab_Order_ID
+Payment method,Payment rows retained; amounts regenerated and reconciled at Payment_ID grain
+Payment reconciliation tolerance,0.02 EGP
+Date dimension coverage,2022-01-01 through 2025-12-31
+Clinical dose safety,NOT_TESTED; no clinical protocol was supplied
+Use cases,7
+KPI definitions,40
+Source preservation,Original source workbook preserved unchanged
+Active stored-column relationships checked,54
+Observed PK issues,0
+Observed FK issues,0
+Observed payment reconciliation issues,0
+Output workbook,Healthcare_Intelligence_Final_Dataset.xlsx

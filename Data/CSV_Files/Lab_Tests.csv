@@ -1,0 +1,10 @@
+﻿Test_ID,Test_Name,Test_Category,Default_Unit,Result_Type,Description
+TST001,Complete Blood Count (CBC) with differential,Hematology,x10^9/L,Quantitative,"WBC, haemoglobin, platelets and absolute neutrophil count"
+TST002,Renal Function Panel,Clinical Chemistry,mg/dL,Quantitative,Serum creatinine and urea
+TST003,Serum Electrolytes,Clinical Chemistry,mmol/L,Quantitative,"Sodium, potassium and total calcium"
+TST004,Liver Function Panel,Clinical Chemistry,U/L,Quantitative,"ALT, AST, total bilirubin and albumin"
+TST005,Tumor Lysis Panel,Clinical Chemistry,mg/dL,Quantitative,"Uric acid, LDH and phosphate"
+TST006,C-Reactive Protein (CRP),Immunology,mg/L,Quantitative,Inflammatory marker
+TST007,Blood Culture (aerobic),Microbiology,Positive=1 / Negative=0,Qualitative (coded),Aerobic blood culture; organism reported in Result_Notes
+TST008,Coagulation Profile,Hematology,seconds,Quantitative,"PT, INR and aPTT"
+TST009,Serum Alpha-Fetoprotein (AFP),Tumor Markers,ng/mL,Quantitative,"Tumor marker (hepatoblastoma, germ cell tumors)"

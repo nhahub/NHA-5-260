@@ -1,0 +1,61 @@
+﻿From_Table,From_Column,To_Table,To_Column,Cardinality,Filter_Direction,Active,Optional_Key,Purpose
+Patients,Location_ID,Dim_Locations,Location_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Patients to Dim_Locations
+Dim_Locations,Governorate_ID,Governorates,Governorate_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Dim_Locations to Governorates
+Hospitals,Location_ID,Dim_Locations,Location_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Hospitals to Dim_Locations; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Departments,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Departments to Hospitals
+Doctors,Department_ID,Departments,Department_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Doctors to Departments
+Doctors,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Doctors to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Providers,Location_ID,Dim_Locations,Location_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Providers to Dim_Locations; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Providers,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Providers to Hospitals
+Visits,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Visits to Patients
+Visits,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Visits to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Visits,Department_ID,Departments,Department_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Visits to Departments
+Visits,Doctor_ID,Doctors,Doctor_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Visits to Doctors
+Visits,Appointment_ID,Appointments,Appointment_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),Yes - blank allowed,Link Visits to Appointments; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Appointments,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Appointments to Patients
+Appointments,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Appointments to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Appointments,Department_ID,Departments,Department_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Appointments to Departments; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Appointments,Doctor_ID,Doctors,Doctor_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Appointments to Doctors
+Diagnoses,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Diagnoses to Visits
+Diagnoses,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Diagnoses to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Patient_History,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Patient_History to Patients
+Symptoms,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Symptoms to Visits
+Symptoms,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Symptoms to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Medications,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Medications to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Medications,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Medications to Visits
+Medications,Prescribed_By_Doctor_ID,Doctors,Doctor_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Medications to Doctors; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Lab_Orders,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Lab_Orders to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Lab_Orders,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Lab_Orders to Visits
+Lab_Orders,Test_ID,Lab_Tests,Test_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Lab_Orders to Lab_Tests
+Lab_Orders,Ordering_Doctor_ID,Doctors,Doctor_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Lab_Orders to Doctors; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Lab_Orders,Lab_ID,Providers,Provider_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Lab_Orders to Providers
+Lab_Results,Lab_Order_ID,Lab_Orders,Lab_Order_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Lab_Results to Lab_Orders
+Lab_Results,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Lab_Results to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Procedures,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Procedures to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Procedures,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Procedures to Visits
+Procedures,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Procedures to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Procedures,Doctor_ID,Doctors,Doctor_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Procedures to Doctors; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Vaccinations,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Vaccinations to Patients
+Vaccinations,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Vaccinations to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Vaccinations,Provider_ID,Providers,Provider_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Vaccinations to Providers
+Admissions,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Admissions to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Admissions,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Admissions to Visits
+Admissions,Hospital_ID,Hospitals,Hospital_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Admissions to Hospitals; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Payments,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Payments to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Payments,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Payments to Visits
+Payments,Admission_ID,Admissions,Admission_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),Yes - blank allowed,Link Payments to Admissions; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Payments,Lab_Order_ID,Lab_Orders,Lab_Order_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),Yes - blank allowed,Link Payments to Lab_Orders; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Payments,Medication_ID,Medications,Medication_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),Yes - blank allowed,Link Payments to Medications; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Payments,Procedure_ID,Procedures,Procedure_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),Yes - blank allowed,Link Payments to Procedures; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Treatment_Outcomes,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),No (validation only / use USERELATIONSHIP),No,Link Treatment_Outcomes to Patients; inactive to avoid ambiguous filter paths (reach via Visits or the department)
+Treatment_Outcomes,Visit_ID,Visits,Visit_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Treatment_Outcomes to Visits
+Patient_Insurance,Patient_ID,Patients,Patient_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Patient_Insurance to Patients
+Patient_Insurance,Insurance_ID,Insurance,Insurance_ID,Many-to-one (*:1),Single (dimension filters fact),Yes,No,Link Patient_Insurance to Insurance
+Visits,Visit_Date (calculated = DATE of Visit_DateTime),Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Appointments,Appointment_Date (calculated),Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Admissions,Admission_Date (calculated),Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Lab_Orders,Order_Date (calculated),Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Payments,Service_Date,Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Procedures,Procedure_Date,Date,Date,Many-to-one (*:1),Single,Yes,No,Time intelligence; create the calculated date column in Power BI/SQL before relating
+Visits,Patient_ID -> Patients.Location_ID -> Dim_Locations -> Governorates,Governorates,Governorate_ID,Snowflake path,Single,Yes,No,Visit trends by governorate/region through patient home location
+Model note,-,-,-,-,-,-,-,"Recommended model: Visits is the central encounter fact; detail facts (Lab_Orders, Medications, Procedures, Symptoms, Diagnoses, Admissions, Treatment_Outcomes, Payments) relate to Visits; Lab_Results relates to Lab_Orders. Do not relate fact tables to each other except header-detail pairs. Count visits with DISTINCTCOUNT(Visit_ID) to avoid double counting."

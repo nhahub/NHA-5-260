@@ -1,0 +1,10 @@
+﻿Limitation,Description
+Clinical validation,"Diagnoses, medications, dosages, laboratory results, and reference ranges have not been validated by clinicians."
+Decision use,Clinical fields are training scenarios and must not guide diagnosis or treatment.
+Young-adult scope,The project scope includes young adults aged 19-22.
+Follow-up completion,Overdue follow-up uses a later completed Follow-up visit as a proxy because no direct outcome-to-completion key exists.
+Geographic interpretation,Governorate is a residence grouping; it does not measure travel distance or travel time.
+Financial interpretation,EGP values are illustrative training amounts and do not describe actual prices or revenue.
+Date scope,The Date dimension covers 2022-01-01 through 2025-12-31; encounter dates end by 2025-11-15 to allow due dates in range.
+Demographic categories,The Gender field uses the source Female/Male categories.
+Reference ranges,Result flags are calculated against source-stored ranges and are not clinically validated.

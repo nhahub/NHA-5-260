@@ -18,7 +18,7 @@ The Healthcare Intelligence \& Patient Care Analytics System aims to support hea
 
 
 
-The project integrates multiple data analytics tools and technologies into an end-to-end workflow, from data collection and cleaning to analysis, visualization, and reporting.
+The project integrates SQL Server, Python, Excel, and Power BI into an end-to-end analytics workflow, from data collection and cleaning to analysis, visualization, and reporting.
 
 
 
@@ -96,7 +96,13 @@ REPOSITORY STRUCTURE
 
 Data/
 
-Contains healthcare datasets in Excel, CSV, and ZIP formats.
+Contains the main healthcare datasets and supporting data files.
+
+
+
+Data/CSV\_Files/
+
+Contains 41 CSV files, including healthcare tables, reference data, KPI definitions, data quality reports, and validation results.
 
 
 

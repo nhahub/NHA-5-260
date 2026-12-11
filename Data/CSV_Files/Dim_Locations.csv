@@ -1,0 +1,107 @@
+﻿Location_ID,Governorate_ID,City,District,Location_Type
+LOC000001,GOV01,القاهرة,السيدة زينب,Urban District
+LOC000002,GOV01,القاهرة,مدينة نصر,Urban District
+LOC000003,GOV01,القاهرة,شبرا,Urban District
+LOC000004,GOV01,القاهرة,حلوان,Urban District
+LOC000005,GOV01,القاهرة,المطرية,Urban District
+LOC000006,GOV01,القاهرة,عين شمس,Urban District
+LOC000007,GOV01,القاهرة,المعادي,Urban District
+LOC000008,GOV02,الجيزة,الهرم,Urban District
+LOC000009,GOV02,الجيزة,إمبابة,Urban District
+LOC000010,GOV02,الجيزة,بولاق الدكرور,Urban District
+LOC000011,GOV02,مدينة 6 أكتوبر,وسط المدينة,City
+LOC000012,GOV02,العياط,وسط المدينة,City
+LOC000013,GOV02,الصف,وسط المدينة,City
+LOC000014,GOV03,بنها,وسط المدينة,Governorate Capital
+LOC000015,GOV03,شبرا الخيمة,بهتيم,City
+LOC000016,GOV03,قليوب,وسط المدينة,City
+LOC000017,GOV03,الخانكة,وسط المدينة,City
+LOC000018,GOV03,طوخ,وسط المدينة,City
+LOC000019,GOV04,الإسكندرية,سيدي جابر,Urban District
+LOC000020,GOV04,الإسكندرية,المنتزه,Urban District
+LOC000021,GOV04,الإسكندرية,العجمي,Urban District
+LOC000022,GOV04,الإسكندرية,محرم بك,Urban District
+LOC000023,GOV04,برج العرب,وسط المدينة,City
+LOC000024,GOV05,دمنهور,وسط المدينة,Governorate Capital
+LOC000025,GOV05,كفر الدوار,وسط المدينة,City
+LOC000026,GOV05,رشيد,وسط المدينة,City
+LOC000027,GOV05,إيتاي البارود,وسط المدينة,City
+LOC000028,GOV06,الزقازيق,وسط المدينة,Governorate Capital
+LOC000029,GOV06,العاشر من رمضان,وسط المدينة,City
+LOC000030,GOV06,بلبيس,وسط المدينة,City
+LOC000031,GOV06,منيا القمح,وسط المدينة,City
+LOC000032,GOV06,أبو كبير,وسط المدينة,City
+LOC000033,GOV07,المنصورة,توريل,Governorate Capital
+LOC000034,GOV07,ميت غمر,وسط المدينة,City
+LOC000035,GOV07,طلخا,وسط المدينة,City
+LOC000036,GOV07,المنزلة,وسط المدينة,City
+LOC000037,GOV07,السنبلاوين,وسط المدينة,City
+LOC000038,GOV08,طنطا,وسط المدينة,Governorate Capital
+LOC000039,GOV08,المحلة الكبرى,وسط المدينة,City
+LOC000040,GOV08,كفر الزيات,وسط المدينة,City
+LOC000041,GOV08,زفتى,وسط المدينة,City
+LOC000042,GOV09,شبين الكوم,وسط المدينة,Governorate Capital
+LOC000043,GOV09,منوف,وسط المدينة,City
+LOC000044,GOV09,أشمون,وسط المدينة,City
+LOC000045,GOV09,مدينة السادات,وسط المدينة,City
+LOC000046,GOV10,كفر الشيخ,وسط المدينة,Governorate Capital
+LOC000047,GOV10,دسوق,وسط المدينة,City
+LOC000048,GOV10,بيلا,وسط المدينة,City
+LOC000049,GOV10,سيدي سالم,وسط المدينة,City
+LOC000050,GOV11,دمياط,وسط المدينة,Governorate Capital
+LOC000051,GOV11,دمياط الجديدة,وسط المدينة,City
+LOC000052,GOV11,فارسكور,وسط المدينة,City
+LOC000053,GOV12,بورسعيد,حي الشرق,Urban District
+LOC000054,GOV12,بورسعيد,حي الزهور,Urban District
+LOC000055,GOV12,بورسعيد,حي الضواحي,Urban District
+LOC000056,GOV13,الإسماعيلية,وسط المدينة,Governorate Capital
+LOC000057,GOV13,القنطرة غرب,وسط المدينة,City
+LOC000058,GOV13,فايد,وسط المدينة,City
+LOC000059,GOV14,السويس,حي الأربعين,Urban District
+LOC000060,GOV14,السويس,حي فيصل,Urban District
+LOC000061,GOV14,السويس,حي عتاقة,Urban District
+LOC000062,GOV15,الفيوم,وسط المدينة,Governorate Capital
+LOC000063,GOV15,سنورس,وسط المدينة,City
+LOC000064,GOV15,طامية,وسط المدينة,City
+LOC000065,GOV15,إطسا,وسط المدينة,City
+LOC000066,GOV16,بني سويف,وسط المدينة,Governorate Capital
+LOC000067,GOV16,الواسطى,وسط المدينة,City
+LOC000068,GOV16,ببا,وسط المدينة,City
+LOC000069,GOV16,الفشن,وسط المدينة,City
+LOC000070,GOV17,المنيا,وسط المدينة,Governorate Capital
+LOC000071,GOV17,ملوي,وسط المدينة,City
+LOC000072,GOV17,مغاغة,وسط المدينة,City
+LOC000073,GOV17,سمالوط,وسط المدينة,City
+LOC000074,GOV17,بني مزار,وسط المدينة,City
+LOC000075,GOV18,أسيوط,وسط المدينة,Governorate Capital
+LOC000076,GOV18,ديروط,وسط المدينة,City
+LOC000077,GOV18,القوصية,وسط المدينة,City
+LOC000078,GOV18,منفلوط,وسط المدينة,City
+LOC000079,GOV18,أبنوب,وسط المدينة,City
+LOC000080,GOV19,سوهاج,وسط المدينة,Governorate Capital
+LOC000081,GOV19,جرجا,وسط المدينة,City
+LOC000082,GOV19,طهطا,وسط المدينة,City
+LOC000083,GOV19,أخميم,وسط المدينة,City
+LOC000084,GOV19,البلينا,وسط المدينة,City
+LOC000085,GOV20,قنا,وسط المدينة,Governorate Capital
+LOC000086,GOV20,نجع حمادي,وسط المدينة,City
+LOC000087,GOV20,قوص,وسط المدينة,City
+LOC000088,GOV20,أبو تشت,وسط المدينة,City
+LOC000089,GOV21,الأقصر,وسط المدينة,Governorate Capital
+LOC000090,GOV21,إسنا,وسط المدينة,City
+LOC000091,GOV21,أرمنت,وسط المدينة,City
+LOC000092,GOV22,أسوان,وسط المدينة,Governorate Capital
+LOC000093,GOV22,كوم أمبو,وسط المدينة,City
+LOC000094,GOV22,إدفو,وسط المدينة,City
+LOC000095,GOV23,الغردقة,وسط المدينة,Governorate Capital
+LOC000096,GOV23,سفاجا,وسط المدينة,City
+LOC000097,GOV23,رأس غارب,وسط المدينة,City
+LOC000098,GOV24,الخارجة,وسط المدينة,Governorate Capital
+LOC000099,GOV24,الداخلة,موط,City
+LOC000100,GOV25,مرسى مطروح,وسط المدينة,Governorate Capital
+LOC000101,GOV25,الحمام,وسط المدينة,City
+LOC000102,GOV25,سيوة,وسط المدينة,City
+LOC000103,GOV26,العريش,وسط المدينة,Governorate Capital
+LOC000104,GOV26,بئر العبد,وسط المدينة,City
+LOC000105,GOV27,الطور,وسط المدينة,Governorate Capital
+LOC000106,GOV27,شرم الشيخ,وسط المدينة,City

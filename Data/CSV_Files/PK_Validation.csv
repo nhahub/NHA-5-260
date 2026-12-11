@@ -1,0 +1,34 @@
+﻿Table_Name,Primary_Key,Rows,Null_Count,Duplicate_Count,Unique_Count,Status
+Patients,Patient_ID,9000,0,0,9000,PASS
+Visits,Visit_ID,29844,0,0,29844,PASS
+Diagnoses,Diagnosis_ID,14202,0,0,14202,PASS
+Patient_History,History_ID,13086,0,0,13086,PASS
+Symptoms,Symptom_ID,44298,0,0,44298,PASS
+Medications,Medication_ID,70290,0,0,70290,PASS
+Lab_Orders,Lab_Order_ID,227214,0,0,227214,PASS
+Lab_Results,Lab_Result_ID,571672,0,0,571672,PASS
+Procedures,Procedure_ID,35478,0,0,35478,PASS
+Vaccinations,Vaccination_ID,4356,0,0,4356,PASS
+Hospitals,Hospital_ID,4,0,0,4,PASS
+Departments,Department_ID,22,0,0,22,PASS
+Doctors,Doctor_ID,72,0,0,72,PASS
+Providers,Provider_ID,9,0,0,9,PASS
+Appointments,Appointment_ID,36540,0,0,36540,PASS
+Admissions,Admission_ID,8766,0,0,8766,PASS
+Payments,Payment_ID,364554,0,0,364554,PASS
+Treatment_Outcomes,Outcome_ID,29844,0,0,29844,PASS
+Insurance,Insurance_ID,7,0,0,7,PASS
+Patient_Insurance,Patient_Insurance_ID,9450,0,0,9450,PASS
+Date,Date,1461,0,0,1461,PASS
+Governorates,Governorate_ID,27,0,0,27,PASS
+Dim_Locations,Location_ID,106,0,0,106,PASS
+Lab_Tests,Test_ID,9,0,0,9,PASS
+Project_Summary,Item,14,0,0,14,PASS
+Data_Dictionary,Table_Name + Column_Name,340,0,0,340,PASS
+Relationships,From_Table + From_Column + To_Table + To_Column,60,0,0,60,PASS
+Quality_Checks,Check_ID,24,0,0,24,PASS
+Data_Sources,Source_Name,10,0,0,10,PASS
+Limitations,Limitation,9,0,0,9,PASS
+Hospital_Profile,Hospital_Name + Fact,9,0,0,9,PASS
+KPI_Definitions,KPI_ID,40,0,0,40,PASS
+Data_Generation_Log,Item,37,0,0,37,PASS

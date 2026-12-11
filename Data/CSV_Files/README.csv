@@ -1,0 +1,26 @@
+﻿Section,Description
+Project,"Healthcare Intelligence & Patient Flow Analytics, prepared for SQL Server and Power BI analysis."
+Dataset disclosure,"This workbook contains fictional training data. It is not actual patient information, actual hospital records, or verified data from 57357."
+Purpose,"Operational, patient-flow, financial and laboratory KPI development across seven project use cases."
+Scope,"Pediatric oncology and young patients, including young adults aged 19-22. Age is calculated as of 2025-12-31."
+Workbook structure,"Operational and reference data sheets come first, documentation sheets follow, and quality-check sheets are grouped at the end. Every populated worksheet contains one formatted Excel table."
+Key entities,"Patients, Visits, Diagnoses, Patient_History, Symptoms, Appointments, Admissions, Treatment_Outcomes, Medications, Lab_Orders, Lab_Results, Procedures, Vaccinations, Payments, Insurance, Patient_Insurance, Date, and the existing reference entities."
+Patient grain,One row per Patient_ID. Patient_Name was appended because the source Patients table had no full-name field.
+Visit grain,"One row per Visit_ID. Visit_Status retains the source Completed and Left Without Being Seen categories; appointment status remains in Appointments. Patients can have multiple visits, and dependent records retain their separate grains."
+Laboratory grain,One Lab_Order_ID can have multiple Lab_Results rows. Completion counts orders; turnaround uses the first valid result timestamp once per Lab_Order_ID.
+Financial grain,One row per Payment_ID. Aggregate payments before joining to any one-to-many detail to avoid repeated revenue.
+Relationships,Existing relationship documentation and table names are retained. Stored mandatory foreign keys were checked against parent keys.
+Important one-to-many links,"Patients to Visits; Visits to Diagnoses, Symptoms, Medications, Lab_Orders, Procedures, Admissions and Treatment_Outcomes; Lab_Orders to Lab_Results; service events to Payments."
+Generation method,Controlled reconstruction with seed 20261128. Existing patient and entity primary-key values are retained. Patient profiles and associated operational records were regenerated or reassociated to remove repeated patient-template journeys.
+Female target cohort,"Exactly 4,000 existing Patient_ID values are listed in Female_4000_Audit. Each final row is Female, has a unique Latin-character Egyptian-context name and matching unique gmail.com or yahoo.com email, and retains its source ID."
+Other patients,"The remaining 5,000 existing patient rows were reconstructed as Male profiles. The final population is 4,000 Female and 5,000 Male."
+Names and email,"Patient names use Latin transliterations. Email local parts follow the patient names and use gmail.com or yahoo.com; these are fictional training records, not verified contact identities."
+Cleaning method,"Text whitespace was normalized; patient profiles were diversified; encounter and dependent dates were rebuilt; primary/foreign keys, missing values, types, chronology and payment arithmetic were checked."
+KPI readiness,"KPI_Definitions contains 40 KPIs with use case, actor, source, columns, logic, grain, support status and limitations."
+Follow-up assumption,Overdue follow-up uses Follow_Up_Date as the due date and a later completed Follow-up visit as a completion proxy because no direct Outcome_ID relationship exists.
+Financial assumptions,Illustrative EGP amounts reconcile as gross = insurance coverage + patient paid + outstanding; they do not represent actual prices or revenue.
+Clinical limitations,"Diagnoses, medications, dosages, lab results and reference ranges have not been clinically validated. Pediatric dose safety is NOT_TESTED; do not use the workbook for diagnosis or treatment."
+Geographic limitation,Governorate analysis describes residence groups and does not measure travel distance or travel time.
+Date coverage,Date covers 2022-01-01 through 2025-12-31. Encounters end by 2025-11-15 so follow-up due dates stay in the date range.
+Quality summary,"Patients: 9,000; target Female cohort: 4,000; distinct demographic profiles: 9,000; documented FK failures: 0; tested PK failures: 0; payment arithmetic failures: 0."
+Reproducibility,Random seed 20261128. The source workbook was not overwritten.

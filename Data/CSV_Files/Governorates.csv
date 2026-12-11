@@ -1,0 +1,28 @@
+﻿Governorate_ID,Governorate_Name_Ar,Governorate_Name_En,Region,Population_Estimate,Population_Reference_Year,Urban_Rural_Category
+GOV01,القاهرة,Cairo,Greater Cairo,10248385,2023,Urban Governorate
+GOV02,الجيزة,Giza,Greater Cairo,9514540,2023,Mixed Urban/Rural
+GOV03,القليوبية,Qalyubia,Greater Cairo,6137688,2023,Mixed Urban/Rural
+GOV04,الإسكندرية,Alexandria,Alexandria,5546663,2023,Urban Governorate
+GOV05,البحيرة,Beheira,Delta,6878289,2023,Mixed Urban/Rural
+GOV06,الشرقية,Sharqia,Delta,7909342,2023,Mixed Urban/Rural
+GOV07,الدقهلية,Dakahlia,Delta,7050004,2023,Mixed Urban/Rural
+GOV08,الغربية,Gharbia,Delta,5439085,2023,Mixed Urban/Rural
+GOV09,المنوفية,Monufia,Delta,4736945,2023,Mixed Urban/Rural
+GOV10,كفر الشيخ,Kafr El Sheikh,Delta,3718316,2023,Mixed Urban/Rural
+GOV11,دمياط,Damietta,Delta,1618239,2023,Mixed Urban/Rural
+GOV12,بورسعيد,Port Said,Canal,791749,2023,Urban Governorate
+GOV13,الإسماعيلية,Ismailia,Canal,1452743,2023,Mixed Urban/Rural
+GOV14,السويس,Suez,Canal,792551,2023,Urban Governorate
+GOV15,الفيوم,Faiyum,North Upper Egypt,4080645,2023,Mixed Urban/Rural
+GOV16,بني سويف,Beni Suef,North Upper Egypt,3592039,2023,Mixed Urban/Rural
+GOV17,المنيا,Minya,North Upper Egypt,6337595,2023,Mixed Urban/Rural
+GOV18,أسيوط,Asyut,South Upper Egypt,5061934,2023,Mixed Urban/Rural
+GOV19,سوهاج,Sohag,South Upper Egypt,5727271,2023,Mixed Urban/Rural
+GOV20,قنا,Qena,South Upper Egypt,3640916,2023,Mixed Urban/Rural
+GOV21,الأقصر,Luxor,South Upper Egypt,1400640,2023,Mixed Urban/Rural
+GOV22,أسوان,Aswan,South Upper Egypt,1656218,2023,Mixed Urban/Rural
+GOV23,البحر الأحمر,Red Sea,Frontier,403077,2023,Frontier Governorate
+GOV24,الوادي الجديد,New Valley,Frontier,266926,2023,Frontier Governorate
+GOV25,مطروح,Matrouh,Frontier,547702,2023,Frontier Governorate
+GOV26,شمال سيناء,North Sinai,Frontier,508109,2023,Frontier Governorate
+GOV27,جنوب سيناء,South Sinai,Frontier,116479,2023,Frontier Governorate

@@ -1,0 +1,15 @@
+﻿Item,Description
+Project,Healthcare Intelligence & Patient Flow Analytics
+Patient records,"9,000 existing Patient_ID values retained"
+Female target cohort,"Exactly 4,000 existing records; all final Gender values are Female"
+Age scope,Ages 1-22; young adults aged 19-22 are included
+Operational scope,24 operational and reference tables
+KPI coverage,40 KPI definitions mapped to seven project use cases
+Reference date,2025-12-31
+Demographic profiles,"9,000 distinct demographic combinations after reconstruction"
+Original worksheet rows,"1,597,117 across the 33 source worksheets"
+Output workbook,Healthcare_Intelligence_Final_Dataset.xlsx
+Database compatibility,Separate relational worksheets retain their entity grains and primary keys
+Analysis grains,"Patient, visit, appointment, admission, outcome, lab order, lab result, and payment"
+Date coverage,2022-01-01 through 2025-12-31
+Generation seed,20261128

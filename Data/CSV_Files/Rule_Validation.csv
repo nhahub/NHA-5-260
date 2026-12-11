@@ -1,0 +1,23 @@
+﻿Rule_ID,Table_Name,Rule,Rows_Evaluated,Failed_Rows,Status,Notes
+R001,Patients,"Exactly 4,000 distinct existing Patient_ID values are in the target cohort",4000,0,PASS,3960 source Female rows plus 40 source Male rows.
+R002,Patients,Every target row is Female and preserves its original Patient_ID,4000,0,PASS,No new patients were added.
+R003,Patients,Target names are unique and Latin-character only,4000,0,PASS,Three English-transliterated name components.
+R004,Patients,"Target email addresses are unique, name-derived and end in gmail.com or yahoo.com",4000,0,PASS,Format first.middle.family@gmail.com or first.middle.family@yahoo.com.
+R005,Patients,All non-ID demographic profiles are distinct,9000,0,PASS,"Excludes patient ID, name, email, birth date and registration date."
+R006,Clinical,Independent patient clinical journey fingerprints are distinct,9000,0,PASS,"Fingerprint combines visit, diagnosis, history, symptom, medication, lab, procedure, vaccination, appointment, admission and outcome categories."
+R007,Patients,Age agrees with Birth_Date as of 2025-12-31,9000,0,PASS,Project scope includes ages 19-22.
+R008,All,No null or duplicate primary keys in tested tables,1470854,0,PASS,Keys checked while each data row was written.
+R009,All,Documented stored-column foreign keys resolve to parent keys,5772266,0,PASS,Calculated date columns in Relationships are assessed separately against the Date dimension.
+R010,Visits,Check-in precedes service start and computed wait equals stored minutes,29844,0,PASS,Wait = Service_Start_DateTime - Check_In_DateTime.
+R011,Appointments,Booking date is on or before appointment date,36540,0,PASS,Appointment attendance remains distinct from Visit_Status.
+R012,Admissions,Admission follows visit and discharge follows admission,8766,0,PASS,Length of stay is nonnegative and reconciled to timestamps.
+R013,Lab_Results,First result timestamp follows order time,181921,0,PASS,One first-result timestamp is evaluated per Lab_Order_ID.
+R014,Lab_Orders,"Pending, cancelled and in-progress orders have no result rows",227214,0,PASS,Completed order component results remain one-to-many.
+R015,Payments,Gross equals coverage plus patient paid plus outstanding within 0.02 EGP,364554,0,PASS,Gross total: 308035749.45 EGP.
+R016,Payments,Payment components are nonnegative and insurance does not exceed gross,364554,0,PASS,Amounts checked at Payment_ID grain.
+R017,Treatment_Outcomes,Follow-up requirement varies and due date follows outcome date,29844,0,PASS,Follow-up required: 18463; not required: 11381.
+R018,Appointments,"Completed, Cancelled, No-Show and Scheduled are represented",36540,0,PASS,"{""Completed"": 25812, ""No-Show"": 3819, ""Scheduled"": 2160, ""Cancelled"": 4749}"
+R019,Date,Operational dates fall within the Date dimension,888673,0,PASS,2022-01-01 through 2025-12-31.
+R020,Patients,"All 9,000 names and emails are unique; names are Latin and emails use gmail.com or yahoo.com",9000,0,PASS,"All patient records were reconstructed; email local parts match patient names; the special female requirement applies to exactly 4,000 rows."
+R021,Clinical,Pediatric medication dose safety,0,0,NOT_TESTED,No clinical protocol or qualified clinical review was supplied.
+R022,Visits,Visit_Status values preserve the source status for each Visit_ID,29844,0,PASS,"29,790 Completed; 54 Left Without Being Seen; appointment status is maintained separately."

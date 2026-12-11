@@ -1,0 +1,43 @@
+﻿Area,Original_Row_Count,Final_Row_Count,Rows_Changed_or_Removed,Action,Status
+Project_Summary,13,14,1,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+Patients,9000,9000,9000,"Rebuilt 9,000 profiles; appended Patient_Name; exact 4,000-row Female cohort audited.",Processed; see validation tabs
+Visits,29844,29844,29844,"Reassigned existing Visit_ID rows; preserved source Visit_Status categories and rebuilt encounter dates, waits and duration.",Processed; see validation tabs
+Diagnoses,14202,14202,14202,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Patient_History,13086,13086,13086,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Symptoms,44298,44298,44298,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Medications,70290,70290,70290,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Lab_Orders,227214,227214,227214,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Lab_Results,698040,571672,126368,Retained component rows only for completed orders; regenerated result timestamps and illustrative values.,Processed; see validation tabs
+Procedures,35478,35478,35478,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Vaccinations,4356,4356,4356,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Hospitals,4,4,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Departments,22,22,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Doctors,72,72,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Providers,9,9,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Appointments,36540,36540,36540,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Admissions,8766,8766,8766,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Payments,364554,364554,364554,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Treatment_Outcomes,29844,29844,29844,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Insurance,7,7,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Patient_Insurance,9450,9450,9450,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Date,1461,1461,1461,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Governorates,27,27,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Dim_Locations,106,106,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Lab_Tests,9,9,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Data_Dictionary,217,340,123,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+Relationships,60,60,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Quality_Checks,50,25,25,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+Data_Sources,10,10,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+Limitations,14,9,5,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+Hospital_Profile,9,9,0,"Rebuilt, normalized or validated records while retaining the existing entity structure.",Processed; see validation tabs
+KPI_Definitions,18,40,22,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+Data_Generation_Log,47,37,10,Updated documentation and current quality/row-count statistics.,Processed; see validation tabs
+README,0,25,25,"Project purpose, method, KPI readiness and limitations.",Created and checked during export
+Missing_Report,0,286,286,Field-level missing counts and percentages.,Created and checked during export
+Text_Cleaning,0,257,257,Text fields reviewed and normalization counts.,Created and checked during export
+Type_Validation,0,286,286,Observed value types by original table field.,Created and checked during export
+PK_Validation,0,33,33,Executed primary-key checks.,Created and checked during export
+FK_Validation,0,54,54,Executed stored-column relationship checks.,Created and checked during export
+Rule_Validation,0,22,22,Business and timeline rules actually executed.,Created and checked during export
+Female_4000_Audit,0,4000,4000,"Exact list of 4,000 existing patient rows in the Female cohort.",Created and checked during export
+Cleaning_Summary,0,42,42,Original versus final row counts and actions.,Created and checked during export
