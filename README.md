@@ -1,4 +1,4 @@
-Healthcare Intelligence \& Patient Care Analytics System
+﻿Healthcare Intelligence \& Patient Care Analytics System
 
 
 
@@ -102,7 +102,7 @@ Contains the main healthcare datasets and supporting data files.
 
 Data/CSV\_Files/
 
-Contains 41 CSV files, including healthcare tables, reference data, KPI definitions, data quality reports, and validation results.
+Contains 42 CSV files, including healthcare tables, reference data, KPI definitions, data quality reports, and validation results.
 
 
 
@@ -215,4 +215,5 @@ Technologies: SQL Server, Python, Excel, and Power BI
 
 
 Turning Healthcare Data into Actionable Insights.
+
 
